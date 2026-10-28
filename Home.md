@@ -1,3 +1,5 @@
+> **This app has moved.** RulZ LLM Suite is now part of [RulZ AI Tools Suite](https://github.com/speedyrulz/RulZ-AI-Tools-Suite): its source is in [apps/rulz-llm-suite](https://github.com/speedyrulz/RulZ-AI-Tools-Suite/tree/main/apps/rulz-llm-suite), its downloads are on the [Releases page](https://github.com/speedyrulz/RulZ-AI-Tools-Suite/releases) and its guide is in the [wiki](https://github.com/speedyrulz/RulZ-AI-Tools-Suite/wiki/LLM-Suite). This repository is archived and no longer updated.
+
 # RulZ LLM Suite
 
 RulZ LLM Suite is a Windows desktop app for running large language models on your own computer. It keeps a library of your GGUF model files, loads them into **your own [llama.cpp](https://github.com/ggml-org/llama.cpp) build**, and adds a chat interface, MCP tool calling and a local OpenAI- and Anthropic-compatible API on top. It is modelled on LM Studio's feature set and open source under the MIT License.
